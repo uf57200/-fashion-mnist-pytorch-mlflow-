@@ -4,7 +4,7 @@ A beginner-friendly deep learning project with an interactive Streamlit dashboar
 
 ## Project description
 
-We build a neural network using PyTorch to classify clothing images from the Fashion-MNIST dataset. We compare two model configurations, select the best one using validation accuracy, evaluate it on a separate test set, and track experiment parameters, training metrics, and model weight artifacts with MLflow.
+We develop a PyTorch neural network to classify clothing images from the Fashion-MNIST dataset. Two model configurations are compared, and the better one is chosen based on validation accuracy. The selected model is then evaluated on a separate test set, while MLflow is used to track experiment parameters, training metrics, and model weight artifacts.
 
 ## Features
 
