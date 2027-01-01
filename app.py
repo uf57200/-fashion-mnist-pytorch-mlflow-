@@ -19,7 +19,8 @@ MODEL_DIR = BASE_DIR / "models"
 for folder in (DATA_DIR, MLFLOW_DIR, MODEL_DIR):
     folder.mkdir(exist_ok=True)
 
-mlflow.set_tracking_uri(MLFLOW_DIR.resolve().as_uri())
+MLFLOW_DB = MLFLOW_DIR / "mlflow.db"
+mlflow.set_tracking_uri(f"sqlite:///{MLFLOW_DB.as_posix()}")
 mlflow.set_experiment("Fashion-MNIST-Experiments")
 st.set_page_config(page_title="Fashion AI Lab", page_icon="👕", layout="wide")
 
